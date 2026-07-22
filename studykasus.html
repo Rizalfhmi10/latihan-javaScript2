@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <tittle>Silahkan Isi Formulir Identitas Diri anda !!</tittle>
+    </head>
+    <boddy>
+        <div>
+            <label>Nama Panjang:</label><input type="text" id="namaPanjang"></br>
+            <label>Asal Sekolah :</label><input type="text" id="asalSekolah"></br>
+            <label>Tempat Lahir:</label><input type="text" id="tempatLahir"></br>
+            <label>Nomor Absen :</label><input type="text" id="nomorAbsen"></br>
+            <label>Wali Kelas :</label><input type="text" id="waliKelas"></br>
+            <button type="submit" onclick="getValue()">Periksa data !</button>
+            <div id="div"> </div>
+        </div>
+        <script type="text/javascript">
+        function getValue(){
+        var namaPanjang = document.getElementById("namaPanjang").value;
+        var asalSekolah = document.getElementById("asalSekolah").value;
+        var tempatLahir = document.getElementById("tempatLahir").value;
+        var nomorAbsen = document.getElementById("nomorAbsen").value;
+        var waliKelas = document.getElementById("waliKelas").value;
+        document.getElementById("div").innerHTML = 
+        "nama Panjang :" + namaPanjang + "</br>" + "Asal Sekolah :" + asalSekolah + "</br>" + "Tempat Lahir :" + tempatLahir + "</br>" + "Nomor Absen :" + nomorAbsen + "</br>" + "Wali kelas :" + waliKelas;
+        }
+        </script>
+    </boddy>
+</html>
